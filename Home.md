@@ -1,5 +1,3 @@
-# Overview
-
 This wiki will cover the basic setup and design of the website
 
 ## Hosting and Technology Stack
