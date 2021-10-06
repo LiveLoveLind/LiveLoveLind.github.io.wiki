@@ -10,6 +10,8 @@ To make it easier to quickly experiment with new versions of the site it is reco
 
 [Windows Installer](https://jekyllrb.com/docs/installation/windows/)
 
+[Visual Studio Code download](https://code.visualstudio.com/docs/?dv=win)
+
 Once that is installed, [clone the repository](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github/cloning-a-repository) using [Git](https://gitforwindows.org/)
 
 Open a command line window such as Git Bash or [Powershell Core](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-windows?view=powershell-7.1). Use the command `cd` (change directory) to get to the folder you want to clone the repository to if you have not done that yet. Example `cd C:\some\directory\LiveLoveLind.github.io`
