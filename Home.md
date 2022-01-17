@@ -36,3 +36,7 @@ https://www.namecheap.com/support/knowledgebase/article.aspx/9645/2208/how-do-i-
 https://gist.github.com/mapsam/ce60b87eea561ea6bdbf
 
 https://gist.github.com/notTag/4a60598d018124c9ac4a7b1f3e2bac9a
+
+## Icon Generator
+
+https://favicon.io/favicon-converter/
