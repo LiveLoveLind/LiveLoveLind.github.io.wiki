@@ -24,3 +24,6 @@ Server address: http://127.0.0.1:4000
 ```
 
 Open your browser to `http://localhost:4000` to view the site! When you modify/save files it will auto-rebuild, and you can refresh to page to view the updates.
+
+## Domain Linking 
+https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-a-subdomain
