@@ -8,7 +8,18 @@ https://medium.com/analytics-vidhya/tutorial-removing-large-files-from-git-78dbf
 Often a beginner’s first intuition is just to make a new commit that deletes the large file, something like:
 
 `git rm csv_building_damage_assessment.csv`
+
 `git commit -m "removing large file"`
+
+**What to Do**
+We need to amend (i.e. edit) the commit where the large file was added in order to “rewrite history”.
+
+The number of commands required to do this depends on which commit added the large file. The two scenarios are:
+
+1. The large file was just added in the most recent commit
+2. The large file was committed prior to the most recent commit
+
+see link for how to proceed
 
 ## Resources on last commit removal
 https://gist.github.com/CrookedNumber/8964442
