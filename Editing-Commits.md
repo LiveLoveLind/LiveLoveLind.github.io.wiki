@@ -36,3 +36,7 @@ Use these 2 following commands:
 
 `git reset --hard HEAD^`
 `git push origin -f`
+
+##  Network too slow or Reboot Need or File size too large for Network connection 
+
+![image](https://user-images.githubusercontent.com/89435521/193349694-f231fc45-addb-4ff9-8992-bd624a388aac.png)
