@@ -44,4 +44,5 @@ Use these 2 following commands:
 Suggestions from the internet did not work, may have worked if it was a buffer issue (file size) 
 
 But if not, checking the internet connection strength and finally a reboot may be all you need. 
+
 ![image](https://user-images.githubusercontent.com/89435521/193349835-6cf5b222-3e22-4e9a-819b-d442a22193cc.png)
