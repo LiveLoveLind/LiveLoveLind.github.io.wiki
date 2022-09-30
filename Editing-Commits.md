@@ -1,5 +1,13 @@
 ##  Resources for both just added & added several commits ago
+
+**If you commit a file over 100 MB **
 https://medium.com/analytics-vidhya/tutorial-removing-large-files-from-git-78dbf4cf83a 
+
+**What Not to Do**
+Often a beginner’s first intuition is just to make a new commit that deletes the large file, something like:
+
+`git rm csv_building_damage_assessment.csv`
+`git commit -m "removing large file"`
 
 ## Resources on last commit removal
 https://gist.github.com/CrookedNumber/8964442
