@@ -1,6 +1,6 @@
 ##  Resources for both just added & added several commits ago
 
-**If you commit a file over 100 MB **
+**If you commit a file over 100 MB**
 
 https://medium.com/analytics-vidhya/tutorial-removing-large-files-from-git-78dbf4cf83a 
 
